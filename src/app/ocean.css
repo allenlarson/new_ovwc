@@ -345,12 +345,14 @@
 .ov-footer-grid nav a, .ov-footer-contact a, .ov-footer-contact span { padding: 6px 0; }
 .ov-footer-grid a:hover { color: var(--ink); }
 .ov-footer h4 { margin-bottom: 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
-.ov-legal { display: flex; flex-direction: column; gap: 10px; padding-top: 20px; font-size: 13px; color: var(--ink-3); }
+.ov-legal { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 10px; padding-top: 20px; font-size: 13px; color: var(--ink-3); }
 .ov-legal span:last-child { display: flex; flex-wrap: wrap; gap: 16px; }
 .ov-wordmark {
   margin-top: 26px; text-align: center; font-family: var(--serif); font-size: 25vw; line-height: 0.8; letter-spacing: -0.03em;
   color: transparent; background: var(--wordmark);
   -webkit-background-clip: text; background-clip: text; user-select: none; white-space: nowrap;
+  /* decorative: the giant glyphs overflow upward over the legal row, so never let them catch clicks */
+  pointer-events: none;
 }
 
 /* ── Keyframes ─────────────────────────────────────── */
