@@ -38,12 +38,12 @@ const industries = [
   {
     title: 'Law Firms',
     desc: 'Authoritative sites that build immediate trust and drive qualified consultation requests.',
-    clients: ['Waldo & Lyle', 'Grochow Law', 'KJT Trial Lawyers'],
+    clients: ['Grochow Law', 'KJT Trial Lawyers', 'Rivera Carbone PC'],
   },
   {
     title: 'Home Services',
     desc: 'Local sites built around service areas, reviews and one-click scheduling.',
-    clients: ['Wall To Wall', 'AKK Painting', 'Better View Windows'],
+    clients: ['Wall To Wall', 'AKK Painting', 'Top Stone'],
   },
   {
     title: 'Healthcare',

@@ -8,14 +8,14 @@ import type { Mesh, PlaneGeometry, ShaderMaterial, Vector3 } from 'three';
 // A scroll-driven ribbon of project screenshots that spirals past in 3D, then lands in a grid.
 // The first six projects land in the grid; the rest only appear in the ribbon.
 const WORK = [
-  { title: 'Waldo & Lyle', image: '/work/waldoandlyle.webp' },
   { title: 'Wall To Wall Appliance Repair', image: '/work/walltowallappliancerepair.webp' },
   { title: 'AKK Painting', image: '/work/akkpainting.webp' },
-  { title: 'Better View Windows and More', image: '/work/yourbetterview.webp' },
   { title: 'Grochow Law', image: '/work/grochowlaw.webp' },
   { title: 'RHA Collection', image: '/work/rhacollection.webp' },
   { title: 'Rick Barraza Real Estate', image: '/work/united23.webp' },
   { title: 'Confido CPA', image: '/work/confidocpa.webp' },
+  { title: 'Revance Aesthetics', image: '/work/revance.webp' },
+  { title: 'Top Stone', image: '/work/topstone.webp' },
 ];
 
 const CARD_W = 2.1;
